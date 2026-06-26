@@ -1,0 +1,13 @@
+# Compiled binary
+ticket-system
+ticket-system.exe
+
+# Environment secrets
+.env
+
+# Go test cache
+*.test
+
+# Editor directories
+.vscode/
+.idea/
